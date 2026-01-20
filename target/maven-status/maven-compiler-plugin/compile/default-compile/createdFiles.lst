@@ -1,0 +1,4 @@
+com/example/weatherapi/model/WeatherResponse.class
+com/example/weatherapi/controller/WeatherController.class
+com/example/weatherapi/WeatherApiApplication.class
+com/example/weatherapi/controller/WeatherController$WeatherRequest.class
